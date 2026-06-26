@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Registro de estudiantes</title>
+
+<style>
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f6f8;
+margin: 0;
+padding: 0;
+}
+
+header {
+background-color: #1f3c88;
+color: white;
+text-align: center;
+padding: 25px;
+}
+
+main {
+width: 85%;
+margin: 30px auto;
+background-color: white;
+padding: 25px;
+border-radius: 10px;
+}
+
+h1 {
+margin: 0;
+}
+
+h2 {
+color: #1f3c88;
+border-bottom: 2px solid #1f3c88;
+padding-bottom: 5px;
+}
+
+p {
+color: #444;
+font-size: 16px;
+line-height: 1.5;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 15px;
+margin-bottom: 30px;
+}
+
+th {
+background-color: #1f3c88;
+color: white;
+padding: 12px;
+}
+
+td {
+border: 1px solid #ccc;
+padding: 10px;
+text-align: center;
+}
+
+tr:nth-child(even) {
+background-color: #f0f3f7;
+}
+
+form {
+background-color: #f9f9f9;
+padding: 20px;
+border-radius: 8px;
+border: 1px solid #ddd;
+}
+
+label {
+font-weight: bold;
+color: #333;
+}
+
+input, select {
+width: 100%;
+padding: 9px;
+margin-top: 5px;
+margin-bottom: 15px;
+border: 1px solid #aaa;
+border-radius: 5px;
+}
+
+button {
+background-color: #1f3c88;
+color: white;
+padding: 10px 25px;
+border: none;
+border-radius: 6px;
+cursor: pointer;
+font-size: 15px;
+}
+
+button:hover {
+background-color:yellow;
+}
+
+footer {
+text-align: center;
+background-color: #e5e5e5;
+padding: 15px;
+margin-top: 30px;
+color: #333;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Registro de estudiantes</h1>
+<p>Módulo 2: Desarrollo de Páginas Web</p>
+</header>
+
+<main>
+
+<p>
+En este ejemplo se utiliza una tabla para mostrar información
+y un formulario para capturar nuevos datos de estudiantes.
+</p>
+
+ 
+
+<h2>Lista de estudiantes registrados</h2>
+
+<table>
+<tr>
+<th>No.</th>
+<th>Nombre</th>
+<th>Grupo</th>
+<th>Actividad</th>
+<th>Estatus</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Ana López</td>
+<td>Grupo 4</td>
+<td>Formulario de captura</td>
+<td>En avance</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Carlos Martínez</td>
+<td>Grupo 4</td>
+<td>Formulario de captura</td>
+<td>Pendiente</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>María Hernández</td>
+<td>Grupo 4</td>
+<td>Formulario de captura</td>
+<td>En revisión</td>
+</tr>
+</table>
+
+<h2>Captura de nuevo estudiante</h2>
+
+<div id="carouselExample" class="carousel slide">
+<div class="carousel-inner">
+<div class="carousel-item active">
+<img src="..." class="d-block w-100" alt="...">
+</div>
+<div class="carousel-item">
+<img src="..." class="d-block w-100" alt="...">
+</div>
+<div class="carousel-item">
+<img src="..." class="d-block w-100" alt="...">
+</div>
+</div>
+<button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+<span class="visually-hidden">Previous</span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+<span class="carousel-control-next-icon" aria-hidden="true"></span>
+<span class="visually-hidden">Next</span>
+</button>
+</div>
+
+<form>
+
+<label for="nombre">Nombre del estudiante:</label>
+<input type="text" id="nombre" name="nombre" placeholder="Escribe el nombre completo">
+
+<label for="grupo">Grupo:</label>
+<input type="text" id="grupo" name="grupo" placeholder="Ejemplo: Grupo 4">
+
+<label for="actividad">Actividad:</label>
+<input type="text" id="actividad" name="actividad" placeholder="Ejemplo: Formulario de captura">
+
+<label for="estatus">Estatus:</label>
+<select id="estatus" name="estatus">
+<option value="">Selecciona una opción</option>
+<option value="pendiente">Pendiente</option>
+<option value="avance">En avance</option>
+<option value="revision">En revisión</option>
+<option value="entregado">Entregado</option>
+</select>
+
+<button type="submit">Registrar</button>
+
+</form>
+
+</main>
+
+<footer>
+<p>Práctica de HTML y CSS - Desarrollo Web</p>
+<div class="form-check">
+<input class="form-check-input" type="checkbox" value="" id="checkDefault">
+<label class="form-check-label" for="checkDefault">
+Default checkbox
+</label>
+</div>
+<div class="form-check">
+<input class="form-check-input" type="checkbox" value="" id="checkChecked" checked>
+<label class="form-check-label" for="checkChecked">
+Checked checkbox
+</label>
+</div>
+
+
+</footer>
+
+</body>
+</html>
